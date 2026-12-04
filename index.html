@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>НОВОБАНК</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #101014;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+header {
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #292633;
+}
+.logo { color: #a68aff; font-size: 24px; font-weight: bold; }
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+.hero {
+  padding: 110px 8%;
+  background: radial-gradient(circle at 80% 30%, #39266a, #101014 55%);
+}
+h1 { font-size: 55px; max-width: 650px; }
+h1 span { color: #a68aff; }
+p { color: #b8b5c2; line-height: 1.7; }
+button {
+  background: #9675ff;
+  color: white;
+  padding: 15px 25px;
+  border: none;
+  border-radius: 9px;
+  cursor: pointer;
+}
+section { padding: 65px 8%; }
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 20px;
+}
+.card {
+  background: #1d1b27;
+  border: 1px solid #34303f;
+  border-radius: 15px;
+  padding: 25px;
+}
+.card h3 { color: #b9a3ff; }
+footer {
+  padding: 30px 8%;
+  border-top: 1px solid #292633;
+  color: #aaa;
+}
+html { scroll-behavior: smooth; }
+@media(max-width:600px) {
+  h1 { font-size: 38px; }
+  nav a { margin-left: 8px; font-size: 12px; }
+  header { padding: 20px 5%; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">НОВОБАНК</div>
+  <nav>
+    <a href="#about">О банке</a>
+    <a href="#products">Продукты</a>
+    <a href="#contacts">Контакты</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <p>БАНК НОВЫХ ВОЗМОЖНОСТЕЙ</p>
+  <h1>Финансы, которые <span>двигают вперёд.</span></h1>
+  <p>Современные банковские решения для новых возможностей.</p>
+  <a href="#products"><button>Наши продукты</button></a>
+</div>
+
+<section id="about">
+  <h2>О НОВОБАНКЕ</h2>
+  <p>НОВОБАНК — современный подход к финансовым услугам.
+  Наша миссия — сделать банковское обслуживание удобным,
+  понятным и доступным.</p>
+</section>
+
+<section id="products">
+  <h2>Наши продукты</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Банковские карты</h3>
+      <p>Удобные платежи и покупки каждый день.</p>
+    </div>
+    <div class="card">
+      <h3>Вклады</h3>
+      <p>Возможности для накопления и сбережения средств.</p>
+    </div>
+    <div class="card">
+      <h3>Кредиты</h3>
+      <p>Финансовые решения для разных целей.</p>
+    </div>
+    <div class="card">
+      <h3>Переводы</h3>
+      <p>Удобные повседневные переводы и платежи.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contacts">
+  <h2>Контакты</h2>
+  <p>Телефон: +7 (000) 000-00-00</p>
+  <p>Почта: info@novobank.example</p>
+</section>
+
+<footer>
+  © 2026 НОВОБАНК. Учебный демонстрационный проект.
+</footer>
+
+</body>
+</html>
